@@ -1,0 +1,6 @@
+{
+"personas": [
+{"id":"1545","nombre":"dsfds","edad":12,"nacionalidad":"adfsdf","email":"adsfasdf","telefono":"12156412","tipo":"deportista","deporte":"Ciclismo","disciplina":"Ruta","categoria":"amater","estadisticas":{"mejorMarca":0.00,"peorMarca":0.00,"promedio":0.00,"totalEntrenamientos":0},"registrosEntrenamiento":[]}
+],
+"totalRegistros": 1
+}
